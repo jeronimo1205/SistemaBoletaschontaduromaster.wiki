@@ -1,6 +1,6 @@
 Sistema de Venta de Boletería para Eventos
 
-Una empresa organizadora de eventos realiza diferentes espectáculos como conciertos, obras de teatro y presentaciones culturales. Debido a la gran cantidad de eventos y a la venta constante de entradas, se ha vuelto difícil llevar un control manual de las boletas disponibles, las compras realizadas por los usuarios y los pagos registrados.
+Una empresa organizadora de eventos realiza diferentes espectáculos como partidos de futbol, conciertos, obras de teatro y presentaciones culturales. Debido a la gran cantidad de eventos y a la venta constante de entradas, se ha vuelto difícil llevar un control manual de las boletas disponibles, las compras realizadas por los usuarios y los pagos registrados.
 
 Para solucionar este problema se propone desarrollar un sistema de venta de boletería que permita almacenar y gestionar la información de los eventos y facilitar la compra de boletas por parte de los usuarios.
 
