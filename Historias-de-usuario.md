@@ -37,7 +37,7 @@ Asientos: [ Seleccionar ]
 
 ## Autor
 
-@jeronimo
+@jeronimo @omar
 
 ---
 
