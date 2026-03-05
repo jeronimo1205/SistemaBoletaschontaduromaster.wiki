@@ -1,4 +1,6 @@
-<img width="901" height="739" alt="image" src="https://github.com/user-attachments/assets/e0360744-f51e-4103-8189-4c294522b36e" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/80898709-c885-4abf-8da3-07ef494ed76a" />
+
 
 | Concepto | Descripción | Observaciones |
 |---------|-------------|--------------|
