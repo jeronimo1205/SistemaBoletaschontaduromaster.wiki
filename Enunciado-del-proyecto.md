@@ -1,95 +1,27 @@
 Sistema de Venta de Boletería para Eventos
-1. Introducción
 
-Actualmente muchos eventos como conciertos, obras de teatro, conferencias o espectáculos requieren un sistema eficiente para la gestión y venta de entradas. La administración manual de boletas puede generar errores en la disponibilidad, dificultades para el control de pagos y problemas en el seguimiento de las compras realizadas por los usuarios.
+Una empresa organizadora de eventos realiza diferentes espectáculos como conciertos, obras de teatro y presentaciones culturales. Debido a la gran cantidad de eventos y a la venta constante de entradas, se ha vuelto difícil llevar un control manual de las boletas disponibles, las compras realizadas por los usuarios y los pagos registrados.
 
-Con el fin de mejorar la organización y control de la venta de entradas, se propone desarrollar un Sistema de Venta de Boletería, que permita administrar eventos, gestionar las zonas de ubicación disponibles y facilitar a los usuarios la compra y reserva de boletas de manera ordenada y segura.
+Para solucionar este problema se propone desarrollar un sistema de venta de boletería que permita almacenar y gestionar la información de los eventos y facilitar la compra de boletas por parte de los usuarios.
 
-2. Problema
+El sistema deberá permitir registrar un listado de eventos donde se almacene información como el nombre del evento, fecha, hora, lugar, patrocinador y la cantidad total de boletas disponibles. Cada evento tendrá diferentes zonas o localidades para la venta de entradas, por ejemplo Zona A, Zona B y Zona C, cada una con un precio y una cantidad específica de boletas disponibles.
 
-La gestión manual o desorganizada de la venta de boletas puede ocasionar problemas como:
+El organizador del evento podrá crear nuevos eventos en cualquier momento, así como modificar su información o eliminar eventos en caso de que se haya registrado uno incorrectamente o el evento haya sido cancelado.
 
-Falta de control sobre la cantidad de boletas disponibles.
+Cuando un usuario consulte la lista de eventos disponibles, podrá seleccionar uno para ver su información detallada, incluyendo las zonas disponibles y la cantidad de boletas que quedan en cada zona. Desde esta vista el usuario podrá reservar o comprar boletas, indicando la zona, el número de entradas que desea adquirir y sus datos personales como nombre, número de identificación, teléfono y correo electrónico.
 
-Dificultades para registrar las compras realizadas por los usuarios.
+El sistema permitirá que un usuario pueda comprar boletas de diferentes zonas dentro de un mismo evento, siempre respetando un máximo de diez boletas por compra. Una vez realizada la reserva, las boletas quedarán apartadas por un tiempo máximo de 24 horas, durante el cual el usuario deberá registrar el pago correspondiente.
 
-Problemas para verificar los pagos efectuados.
+Para confirmar la compra, el usuario deberá registrar el pago de las boletas, ingresando el número de comprobante y el valor pagado. Si el valor coincide con el total de la compra, las boletas quedarán asignadas definitivamente al comprador. En caso de que el pago no se registre dentro del tiempo establecido, la reserva será cancelada y las boletas volverán a estar disponibles para otros usuarios.
 
-Riesgo de vender más boletas de las disponibles.
+El sistema también permitirá a los usuarios consultar el historial de compras realizadas, donde podrán ver información como el nombre del evento, número de boletas compradas, zonas seleccionadas, valor total y el estado de la compra, el cual puede ser reservada, pagada o cancelada.
 
-Falta de información clara sobre los eventos disponibles.
+Adicionalmente, el sistema permitirá realizar diferentes tipos de búsquedas para facilitar el acceso a la información, tales como:
 
-Por esta razón, se requiere un sistema que permita administrar de forma adecuada los eventos y las ventas de boletas.
+Buscar eventos utilizando una parte del nombre del evento.
 
-3. Objetivo General
+Buscar compras utilizando el número de identificación del comprador.
 
-Desarrollar un sistema que permita gestionar la creación de eventos y la venta de boletas, facilitando a los usuarios la consulta de eventos disponibles, la reserva de entradas y el registro de pagos correspondientes.
+Consultar las boletas disponibles por zona para un evento específico.
 
-4. Objetivos Específicos
-
-Permitir la creación y administración de eventos con información como nombre, fecha, hora, lugar y patrocinador.
-
-Gestionar la cantidad de boletas disponibles por cada zona o ubicación del evento.
-
-Permitir a los usuarios consultar la lista de eventos disponibles.
-
-Facilitar la compra o reserva de boletas para un evento.
-
-Registrar el pago de las boletas reservadas.
-
-Permitir a los usuarios consultar el historial de sus compras realizadas.
-
-5. Alcance del Sistema
-
-El sistema permitirá administrar eventos y gestionar la venta de boletas considerando tres zonas o localidades dentro de cada evento:
-
-Zona A: $200.000
-
-Zona B: $100.000
-
-Zona C: $50.000
-
-Cada evento contará con un número determinado de boletas distribuidas entre estas zonas.
-Los usuarios podrán reservar boletas por un periodo máximo de 24 horas, tiempo en el cual deberán realizar el pago correspondiente. Si el pago no se registra dentro de ese tiempo, las boletas volverán a estar disponibles para otros usuarios.
-
-6. Actores del Sistema
-
-El sistema contará con dos tipos de usuarios principales:
-
-Organizador
-
-Crear eventos.
-
-Definir la cantidad de boletas disponibles por zona.
-
-Administrar la información del evento.
-
-Comprador
-
-Consultar eventos disponibles.
-
-Reservar o comprar boletas.
-
-Registrar el pago de las boletas.
-
-Consultar el historial de compras realizadas.
-
-7. Funcionalidades principales
-
-El sistema deberá permitir:
-
-Crear eventos con su información básica.
-
-Definir zonas y número de boletas disponibles.
-
-Consultar eventos disponibles.
-
-Comprar o reservar boletas para un evento.
-
-Registrar el pago de una compra.
-
-Consultar el historial de compras realizadas.
-
-8. Resultados Esperados
-
-Con la implementación del sistema de venta de boletería se espera mejorar la gestión de eventos y facilitar el proceso de compra de boletas, brindando a los usuarios una forma organizada y eficiente de acceder a los eventos disponibles.
+Con este sistema se busca mejorar la organización y control de la venta de boletas, permitiendo administrar los eventos de manera más eficiente y facilitar el proceso de compra para los usuarios.
